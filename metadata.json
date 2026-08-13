@@ -1,0 +1,6 @@
+{
+  "name": "Neon Clash Arena",
+  "description": "Real-time multiplayer arcade arena with live lobbies, fast-paced grid battles, and a global leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
